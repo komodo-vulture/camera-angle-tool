@@ -21,6 +21,16 @@ AI 영상을 만들 때 카메라 앵글과 카메라 무빙을 미리 짜 보�
 | **내보내기** | 현재 앵글 PNG, 시작·끝 프레임, 무빙 WebM, 콘티 PNG, 영어·한국어 프롬프트 문구 |
 | **보관** | 저장한 앵글과 무빙, 샷 리스트, 다른 기기에서 이어 쓰는 씬 코드 |
 
+## 데모
+
+아래는 모두 무빙 탭의 무빙을 도구 안의 카메라로 본 모습이에요.
+
+| | |
+|---|---|
+| <img src="assets/orbit.gif" width="320"><br>**드론 오빗**: 올라가면서 피사체 주위를 돌아요 | <img src="assets/vertigo.gif" width="320"><br>**달리줌**: 다가가면서 렌즈를 넓혀요 |
+| <img src="assets/whip.gif" width="320"><br>**휩팬** + 속도 곡선: 느리게, 아주 빠르게, 느리게 | <img src="assets/rack.gif" width="320"><br>**랙포커스**: 초점이 가까운 쪽에서 먼 쪽으로 옮겨가요 |
+| <img src="assets/pushfish.gif" width="320"><br>**슬로우 푸시인** + 어안렌즈 | <img src="assets/light.gif" width="320"><br>**조명 프리셋**: 렘브란트, 림, 로우키, 네온, 골든아워, 실루엣 |
+
 <p>
   <img src="assets/desktop.png" width="520" alt="데스크톱 화면">
   <img src="assets/mobile.png" width="200" alt="모바일 화면">

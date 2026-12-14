@@ -21,6 +21,16 @@ No install, no build, no account. It is one HTML file that runs in the browser o
 | **Output** | PNG of the current angle, start and end frames, WebM of a move, storyboard PNG, prompt text in English and Korean |
 | **Keep** | Saved angles, saved moves, a shot list, and a scene code you can paste on another device |
 
+## See it
+
+Every clip below is a move from the Moves tab, shown through the tool's own camera.
+
+| | |
+|---|---|
+| <img src="assets/orbit.gif" width="320"><br>**Drone orbit**: circle the subject while rising | <img src="assets/vertigo.gif" width="320"><br>**Dolly zoom**: move in while widening the lens |
+| <img src="assets/whip.gif" width="320"><br>**Whip pan** with a custom speed curve: slow, very fast, slow | <img src="assets/rack.gif" width="320"><br>**Rack focus**: depth of field shifts from near to far |
+| <img src="assets/pushfish.gif" width="320"><br>**Slow push-in** with a fisheye lens | <img src="assets/light.gif" width="320"><br>**Lighting presets**: Rembrandt, rim, low-key, neon, golden hour, silhouette |
+
 <p>
   <img src="assets/desktop.png" width="520" alt="Desktop layout">
   <img src="assets/mobile.png" width="200" alt="Mobile layout">
