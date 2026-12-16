@@ -1,88 +1,107 @@
-# Camera Angle Tool
+# Camera Angle Tool 카메라 앵글 도구
 
-[한국어](README.ko.md)
+[한국어](#한국어) · [English](#english)
 
-A browser tool for planning camera angles and camera moves for AI video. Block a scene with simple 3D stand-ins, choose a lens, set a move, and get the angle as an image, start / end frames, a short reference clip, and prompt text.
+브라우저에서 3D로 카메라 앵글과 움직임을 잡고, 영상·이미지 AI 프롬프트로 옮기는 도구입니다.
+A browser-based 3D tool for planning camera angles and moves, then turning them into prompts for AI image/video tools.
 
-![Demo: a jib crane move](assets/demo.gif)
+![Demo: jib crane move](assets/demo.gif)
 
-No install, no build, no account. It is one HTML file that runs in the browser on a phone or a computer.
+**Demo**: https://komodo-vulture.github.io/camera-angle-tool
 
-## What it does
-
-| | |
-|---|---|
-| **Scene** | Several subjects (mannequins or your own `.glb` / `.obj` models), a top-down layout map, and angle presets such as low angle, bird's-eye and Dutch |
-| **Camera** | Lenses 14–200mm, sensor sizes, fisheye (full or circular), anamorphic 2× and 1.33×, depth of field with focus on a subject |
-| **Moves** | Pan, tilt, dolly, truck, boom, pedestal, zoom, orbit, jib, dolly zoom, rack focus, roll, handheld. Stack them or use ready-made sets |
-| **Custom moves** | Place keyframes, or record a live take by moving the camera by hand |
-| **Speed** | Length, playback speed, and a speed curve you draw to go fast, then slow |
-| **Light** | Direction, height, intensity, colour temperature, and presets such as Rembrandt, rim light and low-key |
-| **Output** | PNG of the current angle, start and end frames, WebM of a move, storyboard PNG, prompt text in English and Korean |
-| **Keep** | Saved angles, saved moves, a shot list, and a scene code you can paste on another device |
-
-## See it
-
-Every clip below is a move from the Moves tab, shown through the tool's own camera.
+## 데모 · Demo clips
 
 | | |
 |---|---|
-| <img src="assets/orbit.gif" width="320"><br>**Drone orbit**: circle the subject while rising | <img src="assets/vertigo.gif" width="320"><br>**Dolly zoom**: move in while widening the lens |
-| <img src="assets/whip.gif" width="320"><br>**Whip pan** with a custom speed curve: slow, very fast, slow | <img src="assets/rack.gif" width="320"><br>**Rack focus**: depth of field shifts from near to far |
-| <img src="assets/pushfish.gif" width="320"><br>**Slow push-in** with a fisheye lens | <img src="assets/light.gif" width="320"><br>**Lighting presets**: Rembrandt, rim, low-key, neon, golden hour, silhouette |
+| <img src="assets/orbit.gif" width="320"><br>**드론 오빗 · Drone orbit** | <img src="assets/vertigo.gif" width="320"><br>**달리줌 · Dolly zoom** |
+| <img src="assets/whip.gif" width="320"><br>**휩팬 + 속도 곡선 · Whip pan with a speed curve** | <img src="assets/rack.gif" width="320"><br>**랙포커스 · Rack focus** |
+| <img src="assets/pushfish.gif" width="320"><br>**푸시인 + 어안 · Push-in with fisheye** | <img src="assets/light.gif" width="320"><br>**조명 프리셋 · Lighting presets** |
 
 <p>
-  <img src="assets/desktop.png" width="520" alt="Desktop layout">
-  <img src="assets/mobile.png" width="200" alt="Mobile layout">
+  <img src="assets/desktop.png" width="520" alt="Desktop">
+  <img src="assets/mobile.png" width="200" alt="Mobile">
 </p>
 <p>
-  <img src="assets/fisheye.png" width="360" alt="Fisheye view">
+  <img src="assets/fisheye.png" width="360" alt="Fisheye">
   <img src="assets/dof.png" width="360" alt="Depth of field">
 </p>
 
-## How to use
+---
 
-1. **Set the starting angle.** Drag in the preview, or use the layout map and sliders on the Scene and Camera tabs.
-2. **Pick a move.** On the Moves tab choose a preset, mix moves, or build your own. A move starts from the current camera position.
-3. **Adjust the speed.** Set the length and the speed curve, and press Play to check it.
-4. **Export.** Save the angle, the start and end frames, or a video of the move. Copy the prompt text from the Save tab.
+## 한국어
 
-## Using it with AI video tools
+AI 영상·이미지를 만들 때마다 카메라 앵글을 말로 설명하기 어려워서 직접 만든 도구입니다. 설치 없이 브라우저에서 바로 열립니다. 폰과 컴퓨터 모두에서 쓸 수 있어요.
 
-The tool does not generate video itself. It gives you things to feed into a video model:
+### 기능
+- **앵글**: 3D 화면에서 카메라 위치·각도를 잡고, 위에서 내려다보는 배치도에서 카메라·피사체·조명을 드래그
+- **렌즈**: 14–200mm 렌즈, 센서 크기, 어안(꽉 찬 / 원형), 아나모픽 2×·1.33×, 피사계 심도
+- **카메라 무브**: 팬, 틸트, 달리, 트럭, 붐, 페데스탈, 줌, 오빗, 지미집, 달리줌, 랙포커스, 롤, 핸드헬드. 추천 세트, 키프레임, 직접 녹화, 속도 곡선 편집
+- **조명·피사체**: 방향·높이·세기·색온도와 조명 프리셋, 여러 피사체, glb/obj 불러오기
+- **저장·내보내기**: 앵글과 무브 저장, 샷 리스트/스토리보드 PNG, 시작·끝 프레임 PNG, 영상(WebM), 프롬프트 문장(한/영)
+- 장면 공유 코드, 한국어/영어 화면 전환
 
-- **Prompt text** describing the shot (angle, shot size, lens, depth of field, light, camera move), in English or Korean, for video or for still images.
-- **Start and end frames** as PNG, for tools that take a first and last frame.
-- **A WebM clip** of the move, for tools that accept a reference video.
+### 사용법
+1. 위 Demo 링크를 엽니다.
+2. 피사체를 놓고 카메라 앵글을 잡습니다.
+3. 필요하면 Moves 탭에서 카메라 무브를 고릅니다. 무브는 지금 카메라 위치에서 시작합니다.
+4. 프롬프트 문장이나 시작·끝 프레임을 내보내 Higgsfield, Kling 등에 씁니다. 툴마다 받는 입력이 다르니 각 툴에서 확인해 주세요.
 
-Tools differ in what they accept, so check each one.
+### 내 컴퓨터에서 실행
+`index.html`을 브라우저로 열면 됩니다. 로컬 서버로 열려면 `python3 -m http.server 8000` 후 http://localhost:8000 을 엽니다. three.js를 CDN에서 불러오므로 처음에는 인터넷이 필요합니다.
 
-## Run it
+### 참고
+- 저장한 앵글·무브·샷·언어 설정은 그 기기 브라우저에 저장됩니다. 다른 기기로 옮길 때는 장면 공유 코드를 쓰세요.
+- 무브 녹화(WebM)는 WebM을 지원하는 브라우저가 필요합니다. 최신 Chrome, Edge는 되고 Safari는 안 될 수 있습니다.
+- 마네킹은 단순한 도형입니다. 외모가 아니라 구도를 보려고 대신 세워 두는 용도입니다.
 
-Open `index.html` in a browser. To serve it locally:
+### 라이선스
+[PolyForm Noncommercial 1.0.0](LICENSE) + 추가 허용.
+- 이 도구로 만든 결과물(이미지, 영상, 프롬프트)은 **상업적으로 써도 됩니다.**
+- 도구 자체나 수정본을 **판매하거나 유료 서비스로 제공하는 것은 안 됩니다.**
 
-```bash
-python3 -m http.server 8000
-```
+### 만든 사람
+Hyunji Shin (신현지) · https://github.com/komodo-vulture
 
-Then open <http://localhost:8000>.
+### 크레딧
+[three.js](https://threejs.org) (MIT)
 
-three.js is loaded from a CDN, so you need an internet connection the first time.
+---
 
-## Publish your own copy
+## English
 
-This repo includes a GitHub Pages workflow. In the repository settings, set Pages to deploy from GitHub Actions and push to `main`.
+I built this because describing camera angles in words every time I make AI video was a pain. It runs in the browser with nothing to install, on a phone or a computer.
 
-## Notes
+### Features
+- **Angles**: set camera position and angle in 3D; drag camera, subjects and lights on a top-down layout map
+- **Lenses**: 14–200mm lenses, sensor sizes, fisheye (full / circular), anamorphic 2× and 1.33×, depth of field
+- **Camera moves**: pan, tilt, dolly, truck, boom, pedestal, zoom, orbit, jib, dolly zoom, rack focus, roll, handheld, with presets, keyframes, live-take recording and an editable speed curve
+- **Lights and subjects**: direction, height, intensity, colour temperature and lighting presets, multiple subjects, glb/obj import
+- **Save and export**: saved angles and moves, shot list / storyboard PNG, start and end frame PNGs, video (WebM), prompt text (EN/KO)
+- Scene share codes, Korean/English UI toggle
 
-- Saved angles, moves, shots and language are stored in your browser's local storage on that device. Use a scene code to move them to another device.
-- Recording a move needs a browser with `MediaRecorder` and WebM support (recent Chrome and Edge work; Safari may not).
-- The mannequins are simple shapes. They stand in for people so you can judge framing, not appearance.
+### How to use
+1. Open the demo link above.
+2. Place a subject and set up the camera angle.
+3. Pick a camera move in the Moves tab if you need one. A move starts from the current camera position.
+4. Export the prompt text or start/end frames and use them in Higgsfield, Kling, etc. Each tool accepts different inputs, so check what yours takes.
 
-## Credits
+### Run it locally
+Open `index.html` in a browser. To serve it, run `python3 -m http.server 8000` and open http://localhost:8000. three.js loads from a CDN, so you need an internet connection the first time.
 
-Built with [three.js](https://threejs.org) (MIT).
+### Notes
+- Saved angles, moves, shots and the language setting live in that device's browser. Use a scene share code to move them to another device.
+- Recording a move (WebM) needs a browser with WebM support. Recent Chrome and Edge work; Safari may not.
+- The mannequins are simple shapes that stand in for people so you can judge framing, not appearance.
 
-## License
+### License
+[PolyForm Noncommercial 1.0.0](LICENSE) plus an additional grant.
+- Outputs made with the tool (images, videos, prompts) **may be used commercially.**
+- **Selling the tool or modified versions, or offering it as a paid service, is not allowed.**
 
-MIT. See [LICENSE](LICENSE).
+### Author
+Hyunji Shin · https://github.com/komodo-vulture
+
+### Credits
+[three.js](https://threejs.org) (MIT)
+
+> v0.1 beta. Feedback and bug reports are welcome via Issues.
