@@ -27,9 +27,9 @@ I set the angle and framing in the tool, saved the frame, and used it as the ref
 ## 데모 · Demo clips
 
 <table>
-<tr><td><img src="assets/orbit.gif" width="320"><br>**드론 오빗 · Drone orbit**</td><td><img src="assets/vertigo.gif" width="320"><br>**달리줌 · Dolly zoom**</td></tr>
-<tr><td><img src="assets/whip.gif" width="320"><br>**휩팬 + 속도 곡선 · Whip pan with a speed curve**</td><td><img src="assets/rack.gif" width="320"><br>**랙포커스 · Rack focus**</td></tr>
-<tr><td><img src="assets/pushfish.gif" width="320"><br>**푸시인 + 어안 · Push-in with fisheye**</td><td><img src="assets/light.gif" width="320"><br>**조명 프리셋 · Lighting presets**</td></tr>
+<tr><td><img src="assets/orbit.gif" width="320"><br><b>드론 오빗 · Drone orbit</b></td><td><img src="assets/vertigo.gif" width="320"><br><b>달리줌 · Dolly zoom</b></td></tr>
+<tr><td><img src="assets/whip.gif" width="320"><br><b>휩팬 + 속도 곡선 · Whip pan with a speed curve</b></td><td><img src="assets/rack.gif" width="320"><br><b>랙포커스 · Rack focus</b></td></tr>
+<tr><td><img src="assets/pushfish.gif" width="320"><br><b>푸시인 + 어안 · Push-in with fisheye</b></td><td><img src="assets/light.gif" width="320"><br><b>조명 프리셋 · Lighting presets</b></td></tr>
 </table>
 
 <p>
