@@ -11,13 +11,13 @@ A browser-based 3D tool for planning camera angles and moves, then turning them 
 
 ## 도구에서 잡은 앵글 → AI 이미지 · Angle in the tool → AI image
 
-도구에서 앵글과 구도를 잡고 화면을 저장한 뒤, 마네킹을 참고 이미지로 AI 이미지 도구에 넣어 같은 구도로 만든 결과입니다. 같은 구도에서 컨셉만 바꿨습니다.
-I set the angle and framing in the tool, saved the frame, and used it as the reference for an AI image tool, keeping the framing and changing only the concept.
+도구에서 앵글과 구도를 잡고 화면을 저장한 뒤, 마네킹을 참고 이미지로 AI 이미지 도구에 넣어 같은 구도로 만든 결과입니다. 같은 구도에서 컨셉만 바꿨습니다. 구도 때문에 여러 번 고칠 필요 없이, 원하는 구도를 잡아서 첨부하면 끝입니다.
+I set the angle and framing in the tool, saved the frame, and used it as the reference for an AI image tool, keeping the framing and changing only the concept. No more re-rolling for composition: frame it once, attach it, done.
 
-| | 컨셉 1 · Concept 1 | 컨셉 2 · Concept 2 |
-|---|---|---|
-| **SHOT 1**<br>하이앵글 · 원형 어안 · High angle, circular fisheye | <img src="assets/ai_s1_c1.jpg" width="300"> | <img src="assets/ai_s1_c2.jpg" width="300"> |
-| **SHOT 2**<br>눈높이 · 측면 · Eye level, side profile | <img src="assets/ai_s2_c1.jpg" width="300"> | <img src="assets/ai_s2_c2.jpg" width="300"> |
+| | 컨셉 1 · Concept 1 | 컨셉 2 · Concept 2 | 컨셉 3 · Concept 3 |
+|---|---|---|---|
+| **SHOT 1**<br>하이앵글 · 원형 어안 · High angle, circular fisheye | <img src="assets/ai_s1_c1.jpg" width="220"> | <img src="assets/ai_s1_c2.jpg" width="220"> | <img src="assets/ai_s1_c3.jpg" width="220"> |
+| **SHOT 2**<br>눈높이 · 측면 · Eye level, side profile | <img src="assets/ai_s2_c1.jpg" width="220"> | <img src="assets/ai_s2_c2.jpg" width="220"> | <img src="assets/ai_s2_c3.jpg" width="220"> |
 
 <p>
   <img src="assets/tool_s1.jpg" width="300" alt="SHOT 1 in the tool">
