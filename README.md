@@ -5,7 +5,7 @@
 브라우저에서 3D로 카메라 앵글과 움직임을 잡고, 영상·이미지 AI 프롬프트로 옮기는 도구입니다.
 A browser-based 3D tool for planning camera angles and moves, then turning them into prompts for AI image/video tools.
 
-![Camera tool → AI image: the angle you set is the angle you get](assets/hero.gif)
+![Camera tool → AI image: the angle you set is the angle you get](assets/hero.webp)
 
 **Demo**: https://komodo-vulture.github.io/camera-angle-tool
 
