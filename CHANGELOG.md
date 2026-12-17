@@ -15,3 +15,5 @@ First public release.
 - Start / end frame export, WebM move recording
 - Prompt text (EN / KO), composition guides, scene share codes
 - Korean / English UI
+
+- Shot list: per-shot "Save frame" button (full-resolution PNG of that shot)
