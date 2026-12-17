@@ -58,16 +58,16 @@ AI 영상·이미지를 만들 때마다 카메라 앵글을 말로 설명하기
 ### 사용법
 1. 위 Demo 링크를 엽니다.
 2. 피사체를 놓고 카메라 앵글을 잡습니다.
-3. 필요하면 Moves 탭에서 카메라 무브를 고릅니다. 무브는 지금 카메라 위치에서 시작합니다.
+3. 필요하면 무빙 탭에서 카메라 무브를 고릅니다. 무브는 지금 카메라 위치에서 시작합니다.
 4. 프롬프트 문장이나 시작·끝 프레임을 내보내 Higgsfield, Kling 등에 씁니다. 툴마다 받는 입력이 다르니 각 툴에서 확인해 주세요.
 
 ### Claude · ChatGPT와 함께 쓰기
 이 도구는 따로 연결(API, 플러그인)하는 방식이 아니라, 도구에서 뽑은 결과를 채팅에 붙여 넣어 쓰는 방식입니다.
 1. **프롬프트 문장 붙여넣기**: 도구에서 프롬프트 문장(한/영)을 복사해 채팅에 붙여 넣고 요청합니다.
    > 이 카메라 설명을 Kling용 영상 프롬프트로 다듬어줘. 구도는 바꾸지 말고, 컨셉은 "겨울 눈밭, 빨간 니트"로.
-2. **프레임 이미지 첨부**: `화면 저장` 또는 시작·끝 프레임 PNG를 채팅에 첨부합니다. 마네킹을 인물로 바꾸되 구도(앵글, 렌즈, 화면비)는 그대로 유지해 달라고 적으면 됩니다.
+2. **프레임 이미지 첨부**: 저장 탭의 샷 리스트에서 샷을 추가한 뒤 `화면 저장`을 누르거나, 무빙 탭의 시작·끝 프레임 PNG를 저장해 채팅에 첨부합니다. 마네킹을 인물로 바꾸되 구도(앵글, 렌즈, 화면비)는 그대로 유지해 달라고 적으면 됩니다.
    > 첨부한 이미지의 카메라 앵글, 렌즈, 화면비, 피사체 위치를 그대로 두고, 마네킹을 [인물 설명]으로 바꿔서 이미지를 만들어줘.
-3. **장면 공유 코드 붙여넣기**: 저장 탭의 장면 공유 코드(`CAM1:`으로 시작)를 채팅에 붙여 넣고, 카메라 위치·렌즈·무브를 글로 풀어 달라고 요청합니다. 코드는 JSON을 base64로 바꾼 것이라, 코드를 실행할 수 있는 모델이면 읽어 줍니다.
+3. **장면 공유 코드 붙여넣기**: 저장 탭의 "씬 공유 · 이어하기"에서 만든 코드(`CAM1:`으로 시작)를 채팅에 붙여 넣고, 카메라 위치·렌즈·무브를 글로 풀어 달라고 요청합니다. 코드는 JSON을 base64로 바꾼 것이라, 코드를 실행할 수 있는 모델이면 읽어 줍니다.
 
 ### Claude 아티팩트로 쓰기
 설치 없이 Claude 안에서 쓰고 싶다면 아티팩트로 만들 수 있습니다. 파일이 `index.html` 하나라서 그대로 됩니다.
@@ -120,9 +120,9 @@ I built this because describing camera angles in words every time I make AI vide
 There is no API or plugin to connect. You paste what the tool exports into a chat.
 1. **Paste the prompt text**: copy the prompt text (EN/KO) from the tool and ask for what you need.
    > Polish this camera description into a Kling video prompt. Keep the framing, change the concept to "snowy field, red knit sweater".
-2. **Attach a frame image**: attach `Save frame` or the start/end frame PNG. Ask for the mannequin to be replaced by a person while the framing (angle, lens, aspect ratio) stays the same.
+2. **Attach a frame image**: add a shot in the Save tab's shot list and press `Save frame`, or save the start/end frame PNGs from the Moves tab, then attach the image to the chat. Ask for the mannequin to be replaced by a person while the framing (angle, lens, aspect ratio) stays the same.
    > Keep the camera angle, lens, aspect ratio and subject position of the attached image, and replace the mannequin with [person description].
-3. **Paste a scene share code**: paste the share code from the Save tab (it starts with `CAM1:`) and ask for the camera position, lens and moves to be written out in words. The code is JSON encoded as base64, so a model that can run code can read it.
+3. **Paste a scene share code**: create a code under "Share scene" in the Save tab and paste it (it starts with `CAM1:`) and ask for the camera position, lens and moves to be written out in words. The code is JSON encoded as base64, so a model that can run code can read it.
 
 ### Use it as a Claude artifact
 If you would rather use it inside Claude with nothing to install, you can turn it into an artifact. It is a single `index.html`, so it works as is.
