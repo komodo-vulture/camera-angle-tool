@@ -69,6 +69,14 @@ AI 영상·이미지를 만들 때마다 카메라 앵글을 말로 설명하기
    > 첨부한 이미지의 카메라 앵글, 렌즈, 화면비, 피사체 위치를 그대로 두고, 마네킹을 [인물 설명]으로 바꿔서 이미지를 만들어줘.
 3. **장면 공유 코드 붙여넣기**: 저장 탭의 장면 공유 코드(`CAM1:`으로 시작)를 채팅에 붙여 넣고, 카메라 위치·렌즈·무브를 글로 풀어 달라고 요청합니다. 코드는 JSON을 base64로 바꾼 것이라, 코드를 실행할 수 있는 모델이면 읽어 줍니다.
 
+### Claude 아티팩트로 쓰기
+설치 없이 Claude 안에서 쓰고 싶다면 아티팩트로 만들 수 있습니다. 파일이 `index.html` 하나라서 그대로 됩니다.
+1. 이 저장소의 `index.html`을 열고 전체를 복사합니다.
+2. Claude 채팅에 붙여 넣고 "이걸 아티팩트로 만들어줘"라고 요청합니다.
+3. 만들어진 아티팩트를 공유하면 다른 사람도 같은 화면으로 쓸 수 있습니다. 공유 설정은 Claude 화면에서 직접 합니다.
+
+아티팩트에서는 저장·내보내기 동작이 브라우저에서 직접 여는 것과 다를 수 있습니다.
+
 ### 내 컴퓨터에서 실행
 `index.html`을 브라우저로 열면 됩니다. 로컬 서버로 열려면 `python3 -m http.server 8000` 후 http://localhost:8000 을 엽니다. three.js를 CDN에서 불러오므로 처음에는 인터넷이 필요합니다.
 
@@ -115,6 +123,14 @@ There is no API or plugin to connect. You paste what the tool exports into a cha
 2. **Attach a frame image**: attach `Save frame` or the start/end frame PNG. Ask for the mannequin to be replaced by a person while the framing (angle, lens, aspect ratio) stays the same.
    > Keep the camera angle, lens, aspect ratio and subject position of the attached image, and replace the mannequin with [person description].
 3. **Paste a scene share code**: paste the share code from the Save tab (it starts with `CAM1:`) and ask for the camera position, lens and moves to be written out in words. The code is JSON encoded as base64, so a model that can run code can read it.
+
+### Use it as a Claude artifact
+If you would rather use it inside Claude with nothing to install, you can turn it into an artifact. It is a single `index.html`, so it works as is.
+1. Open `index.html` in this repository and copy all of it.
+2. Paste it into a Claude chat and ask "Make this an artifact."
+3. Share the artifact so others can use the same screen. Sharing is set in the Claude app itself.
+
+Saving and exporting may behave differently in an artifact than in a regular browser tab.
 
 ### Run it locally
 Open `index.html` in a browser. To serve it, run `python3 -m http.server 8000` and open http://localhost:8000. three.js loads from a CDN, so you need an internet connection the first time.
