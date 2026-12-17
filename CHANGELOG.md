@@ -17,3 +17,4 @@ First public release.
 - Korean / English UI
 
 - Shot list: per-shot "Save frame" button (full-resolution PNG of that shot)
+- Reset button (top-left of the stage): tap twice to restore the starting scene
