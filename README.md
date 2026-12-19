@@ -2,8 +2,8 @@
 
 [한국어](#한국어) · [English](#english)
 
-브라우저에서 3D로 카메라 앵글과 움직임을 잡고, 영상·이미지 AI 프롬프트로 옮기는 도구입니다.
-A browser-based 3D tool for planning camera angles and moves, then turning them into prompts for AI image/video tools.
+**내 머릿속 샷 그대로, AI에 넣으세요.** 3D로 앵글·렌즈·조명·카메라 무브를 잡고, 그 프레임을 이미지·영상 AI에 붙이면 끝. 무료, 설치 없이 브라우저에서 바로.
+**Put the shot in your head into AI, exactly as you see it.** Set angle, lens, light and camera move in 3D, save the frame, attach it to any image/video model. Free, no install, runs in your browser.
 
 ![Camera tool → AI image: the angle you set is the angle you get](assets/hero.webp)
 
